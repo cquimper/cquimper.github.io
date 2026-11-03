@@ -613,6 +613,7 @@
     <title>Journals / Book Chapters</title>
     <paper>
       <reference>Dominik Richard, Michael Morin and Claude-Guy Quimper. Iterated Local Search for Coverage Path Planning with Imperfect Extended Detection. To appear in the European Journal of Operational Research, 2026.</reference>
+      <file><label>paper</label><path>https://doi.org/10.1016/j.ejor.2026.10.018</path></file>
     </paper>
     <paper>
       <reference>Anthony Deschênes, Raphaël Boudreault, Jonathan Gaudreault, and Claude-Guy Quimper. The Soft Fixed Route Hybrid Electric Aircraft Charging Problem with Variable Speed. World Electric Vehicle Journal, 16(8):471, 2025.
